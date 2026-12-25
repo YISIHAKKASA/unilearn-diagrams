@@ -1,0 +1,142 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="47_Component" name="47_Component">
+    <mxGraphModel dx="1702" dy="869" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#FFFFFF,#FFFFFF)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cluster_0" parent="1" style="rounded=1;arcSize=4;verticalAlign=top;fillColor=none;strokeColor=light-dark(#000000,#000000);fontSize=15;fontStyle=1;html=1;fontColor=light-dark(#000000,#000000);strokeWidth=4;" value="Client (browser)" vertex="1">
+          <mxGeometry height="198" width="349" x="32" y="8" as="geometry" />
+        </mxCell>
+        <mxCell id="cluster_1" parent="1" style="rounded=1;arcSize=4;verticalAlign=top;fillColor=none;strokeColor=light-dark(#000000,#000000);fontSize=15;fontStyle=1;html=1;fontColor=light-dark(#000000,#000000);strokeWidth=4;" value="PHP Application" vertex="1">
+          <mxGeometry height="471" width="636" x="3" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="cluster_2" parent="1" style="rounded=1;arcSize=4;verticalAlign=top;fillColor=none;strokeColor=light-dark(#000000,#000000);fontSize=15;fontStyle=1;html=1;fontColor=light-dark(#000000,#000000);strokeWidth=2;" value="Data Persistence" vertex="1">
+          <mxGeometry height="117" width="298" x="237" y="724" as="geometry" />
+        </mxCell>
+        <mxCell id="n_chart" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#1ba1e2;strokeColor=#006EAF;spacingLeft=10;" value="&lt;b&gt;Chart.js&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="110" x="50" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_ui" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#1ba1e2;strokeColor=#006EAF;spacingLeft=10;" value="&lt;b&gt;Role-based UI&lt;br&gt;(HTML5/CSS3/JS/Bootstrap)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="210" x="101" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="n_ajax" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#1ba1e2;strokeColor=#006EAF;spacingLeft=10;" value="&lt;b&gt;AJAX / Fetch client&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="167" x="197" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="n_route" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="Request Routing&lt;br&gt;and Controllers" vertex="1">
+          <mxGeometry height="58" width="138" x="211" y="277" as="geometry" />
+        </mxCell>
+        <mxCell id="n_val" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;Validation Service&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="159" x="36" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="n_feat" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;Feature Modules&lt;br&gt;(3.2 – 3.12)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="138" x="269" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="n_auth" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;Authentication and&lt;br&gt;Session Management&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="159" x="385" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="n_rbac" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;RBAC and Scope&lt;br&gt;Authorization&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="130" x="26" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="n_rep" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;Reporting and&lt;br&gt;Audit&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="123" x="103" y="532" as="geometry" />
+        </mxCell>
+        <mxCell id="n_notif" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;Notification Service&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="174" x="262" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="n_file" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;File Service&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="116" x="510" y="541" as="geometry" />
+        </mxCell>
+        <mxCell id="n_data" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=module;jettyWidth=10;jettyHeight=4;fillColor=#d80073;strokeColor=#A50040;spacingLeft=10;" value="&lt;b&gt;Data Access&lt;br&gt;(PDO, prepared statements)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="58" width="218" x="127" y="631" as="geometry" />
+        </mxCell>
+        <mxCell id="n_db" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;shape=cylinder3;size=10;boundedLbl=1;fillColor=#60a917;strokeColor=#2D7600;" value="MySQL" vertex="1">
+          <mxGeometry height="40" width="110" x="255" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="n_fs" parent="1" style="html=1;whiteSpace=wrap;fontSize=13;strokeWidth=1.5;fontColor=#ffffff;rounded=0;fillColor=#60a917;strokeColor=#2D7600;" value="Protected&lt;br&gt;File Storage" vertex="1">
+          <mxGeometry height="58" width="116" x="401" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="n_ui" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_chart" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="n_ui" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_ajax" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="n_ajax" style="html=1;curved=1;fontSize=12;labelBackgroundColor=none;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_route" value="&lt;b&gt;HTTPS&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="n_route" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_val" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="n_route" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_feat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="n_route" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_auth" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="376" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="n_route" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_rbac" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="214" y="434" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="n_feat" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_rep" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="n_feat" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_notif" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="n_feat" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_file" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="353" y="454" />
+              <mxPoint x="371" y="512" />
+              <mxPoint x="454" y="532" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="n_feat" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_data" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="211" y="454" />
+              <mxPoint x="157" y="512" />
+              <mxPoint x="85" y="532" />
+              <mxPoint x="85" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="n_auth" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_data" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="454" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="n_rbac" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_data" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="55" y="532" />
+              <mxPoint x="55" y="611" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="n_rep" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_data" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="n_notif" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_data" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="n_file" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#333333,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_fs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="n_data" style="html=1;curved=1;fontSize=12;labelBackgroundColor=#FFFFFF;strokeColor=light-dark(#000000,#000000);endArrow=block;endFill=1;fontColor=light-dark(#000000,#000000);" target="n_db" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
